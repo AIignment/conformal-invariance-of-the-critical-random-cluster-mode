@@ -6,7 +6,7 @@ title: "Formalize Conformal Invariance of the Critical Random-Cluster Model with
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/conformal-invariance-of-the-critical-random-cluster-mode/#step-pm-157-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Conform
 ### Unlocks
 
 - [[programs/conformal-invariance-of-the-critical-random-cluster-mode/pm-157-frontier|Map barriers, subcases & attack frontier for Conformal Invariance of the Critical Random-Cluster Model with q <= 4]]
+- [[programs/conformal-invariance-of-the-critical-random-cluster-mode/frt_04cbd72508cc|Push the frontier: Conformal Invariance of the Critical Random-Cluster Model with q <= 4]]
 
 <!-- agihome:end -->
 

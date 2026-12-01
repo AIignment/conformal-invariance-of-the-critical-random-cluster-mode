@@ -27,6 +27,8 @@ Prove that the exploration path of the critical random-cluster (FK) model with q
 
 - [[programs/conformal-invariance-of-the-critical-random-cluster-mode/pm-157-formalize|Formalize Conformal Invariance of the Critical Random-Cluster Model with q <= 4 in Lean 4]] `verified` · w20
 - [[programs/conformal-invariance-of-the-critical-random-cluster-mode/pm-157-frontier|Map barriers, subcases & attack frontier for Conformal Invariance of the Critical Random-Cluster Model with q <= 4]] `verified` · w30
+- [[programs/conformal-invariance-of-the-critical-random-cluster-mode/frt_04cbd72508cc|Push the frontier: Conformal Invariance of the Critical Random-Cluster Model with q <= 4]] `verified` · w60
+- [[programs/conformal-invariance-of-the-critical-random-cluster-mode/task_397849e8a5a3e5fc|Compute exact random-cluster connection probabilities on a cycle]] `verified` · w10
 
 <!-- agihome:end -->
 
